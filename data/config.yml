@@ -1,0 +1,34 @@
+seed: 252
+SLOW_MULTIPLIER: 1
+
+
+network:
+  defPort: 32768
+  block_propagation_attempts: 5
+  max_blockchain_length: 20
+  routing_table_starting_size: 7 
+  desired_gamma: 2.3
+  n_trials_optimiz_bar_alb: 5
+  n_trials_final_bar_alb: 10
+
+mining:
+  block_size: 20 
+  block_time: 5 
+
+
+
+kademlia:
+  k_size: 4 #20 
+  initial_contacts_creator: 7 #0
+
+rpc_timeout: 600 # seconds
+
+expiringDict:
+  max_len: 20000 #max elements
+  max_age_seconds: 6000 #ttl in seconds
+
+topology:
+  singleRole: 10 #00
+  doubleRole: 10 #00
+  tripleRole: 10 #0
+
